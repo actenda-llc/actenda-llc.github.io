@@ -4,7 +4,7 @@ This repository contains the official public website for **ACTENDA LLC**, hosted
 
 ## 🌐 Website Overview
 The site provides:
-- **Home Page** – Company introduction and mission  
+- **Home Page** – Company introduction and mission, with a link to [examwise](https://examwise.actenda.com)  
 - **Support Page** – Embedded Microsoft Forms support request form, plus email contact  
 - **Privacy Policy** – Information on how ACTENDA LLC handles customer data  
 
